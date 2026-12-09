@@ -1,0 +1,69 @@
+reference	cell_signal	original_label	gene	entrez	ensembl	source
+MCPcounter	T_cell	T cells	CD28	940	ENSG00000178562	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	CD3D	915	ENSG00000167286	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	CD3G	917	ENSG00000160654	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	CD5	921	ENSG00000110448	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	CD6	923	ENSG00000013725	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	CHRM3-AS2	100506915	ENSG00000233355	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	CTLA4	1493	ENSG00000163599	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	FLT3LG	2323	ENSG00000090554	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	ICOS	29851	ENSG00000163600	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	MAL	4118	ENSG00000172005	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	MGC40069	348035		https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	PBX4	80714	ENSG00000105717	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	SIRPG	55423	ENSG00000089012	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	THEMIS	387357	ENSG00000172673	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	TNFRSF25	8718	ENSG00000215788	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	T_cell	T cells	TRAT1	50852	ENSG00000163519	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Myeloid	Monocytic lineage	ADAP2	55803	ENSG00000184060	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Myeloid	Monocytic lineage	CSF1R	1436	ENSG00000182578	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Myeloid	Monocytic lineage	FPR3	2359	ENSG00000187474	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Myeloid	Monocytic lineage	KYNU	8942	ENSG00000115919	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Myeloid	Monocytic lineage	PLA2G7	7941	ENSG00000146070	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Myeloid	Monocytic lineage	RASSF4	83937	ENSG00000107551	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Myeloid	Monocytic lineage	TFEC	22797	ENSG00000105967	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	ACVRL1	94	ENSG00000139567	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	APLN	8862	ENSG00000171388	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	BCL6B	255877	ENSG00000161940	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	BMP6	654	ENSG00000153162	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	BMX	660	ENSG00000102010	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	CDH5	1003	ENSG00000179776	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	CLEC14A	161198	ENSG00000176435	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	DIPK2B	79742	ENSG00000147113	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	EDN1	1906	ENSG00000078401	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	ADGRL4	64123	ENSG00000162618	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	EMCN	51705	ENSG00000164035	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	ESAM	90952	ENSG00000149564	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	ESM1	11082	ENSG00000164283	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	FAM124B	79843	ENSG00000124019	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	HECW2	57520	ENSG00000138411	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	HHIP	64399	ENSG00000164161	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	KDR	3791	ENSG00000128052	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	MMRN1	22915	ENSG00000138722	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	MMRN2	79812	ENSG00000173269	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	MYCT1	80177	ENSG00000120279	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	PALMD	54873	ENSG00000099260	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	PEAR1	375033	ENSG00000187800	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	PGF	5228	ENSG00000119630	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	PLXNA2	5362	ENSG00000076356	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	PTPRB	5787	ENSG00000127329	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	ROBO4	54538	ENSG00000154133	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	C	8436	ENSG00000168497	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	SHANK3	85358	ENSG00000251322	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	SHE	126669	ENSG00000169291	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	TEK	7010	ENSG00000120156	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	TIE1	7075	ENSG00000066056	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	VEPH1	79674	ENSG00000197415	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+MCPcounter	Endothelial	Endothelial cells	VWF	7450	ENSG00000110799	https://raw.githubusercontent.com/ebecht/MCPcounter/master/Signatures/genes.txt
+GBM_scRNAseq	T_cell	T_cell	CD3D			https://doi.org/10.1172/jci.insight.150861
+GBM_scRNAseq	T_cell	T_cell	CD3E			https://doi.org/10.1172/jci.insight.150861
+GBM_scRNAseq	T_cell	T_cell	GZMK			https://doi.org/10.1172/jci.insight.150861
+GBM_scRNAseq	Myeloid	Macrophage	APOC1			https://doi.org/10.1172/jci.insight.150861
+GBM_scRNAseq	Myeloid	Macrophage	CD163			https://doi.org/10.1172/jci.insight.150861
+GBM_scRNAseq	Myeloid	Macrophage	F13A1			https://doi.org/10.1172/jci.insight.150861
+GBM_scRNAseq	Myeloid	Microglia	CX3CR1			https://doi.org/10.1172/jci.insight.150861
+GBM_scRNAseq	Myeloid	Microglia	P2RY12			https://doi.org/10.1172/jci.insight.150861
+GBM_scRNAseq	Myeloid	Microglia	P2RY13			https://doi.org/10.1172/jci.insight.150861
+GBM_scRNAseq	Endothelial	Endothelial	CLDN5			https://doi.org/10.1172/jci.insight.150861
+GBM_scRNAseq	Endothelial	Endothelial	VWF			https://doi.org/10.1172/jci.insight.150861
+GBM_scRNAseq	Endothelial	Endothelial	CD34			https://doi.org/10.1172/jci.insight.150861

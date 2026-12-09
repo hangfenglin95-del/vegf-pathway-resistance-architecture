@@ -4,6 +4,10 @@ This archive contains the analysis code, frozen figure source data, selected res
 
 The analysis preserves study-specific contrasts and compartments. Discovery contains five datasets and eight resistance contexts. Final external validation contains 12 contexts from eight independent GEO datasets; contexts within GSE64052, GSE84048, and GSE78698 remain nested within their GEO series. Dataset-level recurrence is the primary summary and context-level results are secondary. GSE81465 and GSE45161 are supportive-only. Human analyses are kept separate from experimental validation.
 
+## CBC major revision
+
+The [CBC revision release](https://github.com/hangfenglin95-del/vegf-pathway-resistance-architecture/releases/tag/v0.2.2) provides the reproducibility archive for the harmonized experimental analysis, cross-series and paired-patient permutation tests, leading-edge overlap, and cell-marker sensitivity analyses. The scripts and run instructions are also available under [cbc_revision/](cbc_revision/). Download the release archive for the frozen inputs. The original Phase 10C.1 analysis remains available at [v0.2.1](https://github.com/hangfenglin95-del/vegf-pathway-resistance-architecture/releases/tag/v0.2.1).
+
 ## Package contents
 
 - `scripts/`: ordered R/Python analysis, validation-summary, and figure-rendering scripts, plus the archive verifier. The `legacy_phase9A/` subdirectory preserves the superseded two-dataset validation implementation for provenance and is not part of the current execution path.
